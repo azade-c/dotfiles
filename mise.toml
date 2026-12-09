@@ -3,6 +3,7 @@ experimental = true
 
 [dotfiles]
 "~/.config/hypr/hyprland.lua" = { source = ".config/hypr/hyprland.lua" }
+"~/.config/hypr/looknfeel.lua" = { source = ".config/hypr/looknfeel.lua" }
 "~/.config/brave-origin-flags.conf" = { source = ".config/brave-origin-flags.conf" }
 "~/.config/omarchy/branding/about.txt" = { source = ".config/omarchy/branding/about.txt" }
 "~/.config/omarchy/branding/screensaver.txt" = { source = ".config/omarchy/branding/screensaver.txt" }
