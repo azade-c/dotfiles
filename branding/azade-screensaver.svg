@@ -1,61 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="960" height="420">
-  <rect width="640" height="280" fill="#000000"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 290" width="960" height="435">
+  <rect width="640" height="290" fill="#000000"/>
 
-  <!-- Minimal clean Pyrenees rock ridge underfoot -->
-  <path d="M110 256 L220 236 L345 244 L440 220 L530 256 L516 256 L438 228 L345 250 L220 242 L124 256 Z"
+  <!-- Minimal clean Pyrenees ridge underfoot -->
+  <path d="M96 268 L224 248 L352 256 L460 232 L548 268 L534 268 L458 240 L352 262 L224 254 L110 268 Z"
         fill="#ffffff"/>
 
-  <!-- Far horn (higher arc, cleanly separated from near horn) -->
-  <path d="M426 52 C414 24, 388 10, 354 12 C374 18, 392 30, 408 54 Z" fill="#ffffff"/>
-  <!-- Near horn (lower sweep, clean sky gap between horns) -->
-  <path d="M412 60 C396 36, 368 26, 336 32 C356 36, 376 46, 396 66 Z" fill="#ffffff"/>
+  <!-- Graceful open-sweeping Pyrenean horns (curving up & back-left) -->
+  <path d="M416 54 C402 28, 374 16, 340 22 C360 27, 380 38, 398 60 Z" fill="#ffffff"/>
+  <path d="M430 48 C422 20, 398 6, 364 8 C384 14, 404 28, 418 52 Z" fill="#ffffff"/>
 
-  <!-- Athletic full-body Pyrenean goat silhouette facing RIGHT -->
-  <path d="M412 58
-           C426 52, 442 56, 454 66
-           L484 88
-           C490 94, 490 102, 482 107
-           C472 112, 460 112, 448 108
-           C445 120, 439 130, 430 136
-           C428 124, 426 116, 422 110
-           C412 118, 404 130, 398 146
-           C394 156, 392 166, 392 174
-           L414 202
-           L424 226
-           L412 228
-           L400 206
-           L378 182
-           L368 238
-           L356 240
-           L362 184
-           C342 192, 314 196, 282 194
-           C264 192, 248 188, 236 182
-           L232 208
-           L246 238
-           L234 240
-           L216 208
-           L218 182
-           L196 208
-           L192 242
-           L180 244
-           L182 204
-           L196 168
-           C188 156, 186 140, 190 124
-           C180 116, 168 112, 158 114
-           C166 102, 180 96, 196 102
-           C212 94, 238 92, 276 96
-           C314 100, 344 100, 366 92
-           C384 85, 396 72, 406 62
-           C408 60, 410 59, 412 58 Z"
+  <!-- ATHLETIC, LITHE Chèvre des Pyrénées:
+       - Perky SHORT UPTURNED tufted goat tail!
+       - Lean sloping croup, sculpted thigh, authentic backward hock (jarret) & staggered agile hind legs!
+       - Tucked athletic waist/flank before the hip!
+       - Prominent forward chin beard (barbiche) & upturned-tip Pyrenean ear! -->
+  <path d="M420 52
+           C434 46, 448 50, 460 59
+           L494 82
+           C500 87, 500 94, 493 99
+           C486 103, 476 104, 468 102
+           C472 116, 470 130, 460 140
+           C454 128, 452 116, 450 105
+           C442 104, 434 102, 428 100
+           C416 114, 406 132, 398 152
+           C396 160, 396 168, 396 174
+           L422 206
+           L434 238
+           L424 240
+           L411 210
+           L386 180
+           L378 250
+           L368 252
+           L374 180
+           C354 184, 330 184, 306 180
+           C284 176, 266 168, 250 162
+           C242 174, 236 186, 232 198
+           L242 248
+           L232 250
+           L220 202
+           L214 178
+           C206 188, 198 198, 192 208
+           L196 250
+           L186 252
+           L179 208
+           C184 192, 192 178, 196 164
+           C190 154, 188 140, 192 126
+           C194 119, 197 114, 200 110
+           C186 106, 174 98, 166 86
+           C178 86, 190 90, 202 98
+           C206 96, 212 95, 220 96
+           C248 98, 286 104, 326 106
+           C354 108, 374 102, 390 88
+           C402 78, 410 64, 420 52 Z"
         fill="#ffffff"/>
 
-  <!-- Signature long drooping Pyrenean ear hanging gracefully down-back along neck -->
-  <path d="M418 72 C398 82, 376 104, 364 128 C378 128, 398 114, 416 92 Z" fill="#ffffff"/>
-  <path d="M422 72 C416 88, 402 106, 382 120"
-        fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="round"/>
-
-  <!-- Subtle eye & leg separation -->
-  <ellipse cx="449" cy="78" rx="4.5" ry="2.6" fill="#000000"/>
-  <path d="M376 178 L368 192 M216 178 L206 196"
+  <!-- Authentic Pyrenean ear: sweeps back-down from temple and FLARES SLIGHTLY UP at the tip! -->
+  <path d="M422 66
+           C402 74, 382 88, 362 94
+           C352 97, 344 95, 340 90
+           C348 104, 366 110, 386 104
+           C402 99, 414 88, 422 76 Z"
+        fill="#ffffff"/>
+  <path d="M424 65 C418 78, 404 92, 384 98"
         fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round"/>
+
+  <!-- Subtle eye -->
+  <ellipse cx="456" cy="74" rx="4.2" ry="2.4" fill="#000000"/>
+
+  <!-- Subtle long-coat drape contour (graceful Pyrenean hair flow along chest/flank) -->
+  <path d="M256 142 C284 162, 320 170, 360 166"
+        fill="none" stroke="#000000" stroke-width="3.6" stroke-linecap="round"/>
+
+  <!-- Far leg depth separation + subtle thigh contour -->
+  <path d="M384 176 L376 194 M218 168 L208 188"
+        fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
 </svg>

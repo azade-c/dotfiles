@@ -1,80 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="600" height="560">
-  <rect width="300" height="280" fill="#000000"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 260" width="600" height="520">
+  <rect width="300" height="260" fill="#000000"/>
 
-  <!-- Near horn (left, sweeping gracefully up & back-left) -->
-  <path d="M126 84
-           C112 58, 86 42, 48 38
-           C38 37, 30 39, 24 43
-           C40 48, 58 55, 74 66
-           C90 77, 102 88, 110 100 Z"
+  <!-- Near horn (left): slender, sweeping Pyrenean arc with graceful taper -->
+  <path d="M126 86
+           C112 54, 84 32, 42 30
+           C28 29, 18 33, 12 40
+           C28 40, 46 45, 65 56
+           C86 68, 102 83, 112 100 Z"
         fill="#ffffff"/>
 
-  <!-- Far horn (sweeping gracefully up & back behind crown, cleanly separated) -->
-  <path d="M156 76
-           C150 48, 130 28, 96 20
-           C86 18, 78 19, 72 22
-           C88 28, 106 39, 120 54
-           C130 65, 136 74, 140 84 Z"
+  <!-- Far horn (right): open-lyre Pyrenean curve arching gracefully up & out -->
+  <path d="M154 76
+           C154 46, 172 22, 206 16
+           C218 14, 228 16, 236 22
+           C220 23, 202 31, 190 46
+           C180 58, 174 70, 170 84 Z"
         fill="#ffffff"/>
 
-  <!-- Far drooping Pyrenean ear (positioned BEHIND the right cheek/temple, clearly separated by a black gap!) -->
-  <path d="M196 108
-           C218 112, 242 132, 256 164
-           C259 171, 258 176, 252 177
-           C236 172, 218 158, 204 140
-           C198 132, 194 124, 192 116 Z"
+  <!-- Far ear (right): naturally offset behind temple with clean sky gap — authentic Pyrenean upturned tip -->
+  <path d="M196 106
+           C218 109, 239 121, 258 126
+           C268 128, 276 125, 282 119
+           C275 136, 256 145, 236 141
+           C219 138, 206 128, 197 118 Z"
         fill="#ffffff"/>
 
-  <!-- Head silhouette: shaggy crown forelock, STRAIGHT noble nose bridge, velvety muzzle, neat beard, COMPACT neck -->
-  <path d="M112 94
-           C122 80, 136 74, 150 76
-           C158 70, 168 72, 174 80
-           C182 82, 188 90, 188 100
-           C192 114, 198 132, 206 150
-           C214 166, 222 178, 224 188
-           C226 198, 220 207, 210 212
-           C198 217, 186 218, 176 215
-           C174 228, 168 242, 158 250
-           C154 238, 151 226, 148 216
-           C142 232, 138 244, 134 252
-           C112 252, 92 246, 76 236
-           C86 210, 94 184, 98 156
-           C101 134, 104 112, 112 94 Z"
+  <!-- Refined 3/4 Pyrenean goat head: organic shaggy crown crest, slender sculpted nose bridge, delicate serene muzzle, wispy beard, compact bust -->
+  <path d="M112 92
+           C118 80, 128 73, 138 74
+           C144 66, 154 64, 162 71
+           C170 68, 180 73, 184 84
+           C188 92, 189 102, 192 114
+           C197 132, 205 152, 214 168
+           C220 179, 222 187, 219 194
+           C215 201, 207 205, 197 206
+           C189 207, 182 205, 176 203
+           C178 217, 174 233, 163 245
+           C158 232, 155 220, 152 211
+           C146 222, 141 230, 136 236
+           C117 235, 99 230, 86 220
+           C94 198, 99 175, 102 150
+           C105 130, 107 108, 112 92 Z"
         fill="#ffffff"/>
 
-  <!-- Clean black gap separating the far ear from the noble straight nose bridge! -->
-  <path d="M188 100 C193 116, 199 132, 206 148"
-        fill="none" stroke="#000000" stroke-width="6.5" stroke-linecap="round"/>
-
-  <!-- Near ear: signature long soft drooping Pyrenean ear hanging down-left -->
-  <path d="M114 102
-           C90 108, 64 128, 44 160
-           C39 169, 39 176, 46 179
-           C64 176, 86 162, 102 142
-           C112 130, 118 118, 120 108 Z"
-        fill="#ffffff"/>
-
-  <!-- Crisp ear separation & inner fold -->
-  <path d="M119 102 C120 118, 114 134, 102 148"
-        fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
-  <path d="M106 118 C90 130, 74 146, 58 164"
-        fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
-
-  <!-- Soft shaggy forelock wave (subtle curved wisps, not vertical bars) -->
-  <path d="M138 82 C146 90, 152 96, 160 100
-           M156 80 C166 88, 174 94, 182 98"
-        fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
-
-  <!-- Expressive goat eye (3/4 view, placed cleanly on upper cheek below forelock) -->
-  <path d="M148 134 Q162 125 176 134 Q162 143 148 134 Z" fill="#000000"/>
-  <rect x="157" y="132.5" width="10" height="3.2" rx="1.6" fill="#ffffff"/>
-
-  <!-- Subtle nostril & calm serene muzzle -->
-  <ellipse cx="211" cy="190" rx="5.5" ry="3" transform="rotate(22 211 190)" fill="#000000"/>
-  <path d="M214 205 C204 207, 194 205, 186 201"
-        fill="none" stroke="#000000" stroke-width="3.2" stroke-linecap="round"/>
-
-  <!-- Sculpted cheek/jaw contour separating face from compact collar -->
-  <path d="M148 214 C132 200, 122 182, 118 162"
+  <!-- Subtle tapered shadow only where far ear meets temple (no blunt marker line!) -->
+  <path d="M190 100 C193 110, 196 120, 200 130"
         fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+
+  <!-- Near ear (left): authentic Pyrenean S-curve ear — sweeps down-outward then delicately flares UP at the tip -->
+  <path d="M114 102
+           C90 107, 66 123, 42 132
+           C30 137, 20 135, 13 128
+           C21 147, 42 157, 66 151
+           C88 146, 104 133, 116 116 Z"
+        fill="#ffffff"/>
+
+  <!-- Tapered ear base contour + delicate inner fold -->
+  <path d="M119 102 C119 116, 112 132, 99 144"
+        fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="round"/>
+  <path d="M103 119 C83 130, 60 140, 35 140"
+        fill="none" stroke="#000000" stroke-width="3.5" stroke-linecap="round"/>
+
+  <!-- Delicate shaggy crown forelock wisp (tapered woodcut carve, NOT thick bars) -->
+  <path d="M138 78 C144 87, 152 94, 162 98 C153 96, 145 90, 136 82 Z" fill="#000000"/>
+  <path d="M156 75 C163 84, 171 91, 180 94 C172 93, 164 87, 154 79 Z" fill="#000000"/>
+
+  <!-- Alert, expressive Pyrenean goat eye -->
+  <path d="M149 131 Q163 123 177 131 Q163 139 149 131 Z" fill="#000000"/>
+  <rect x="158" y="129.5" width="10" height="3" rx="1.5" fill="#ffffff"/>
+
+  <!-- Chiseled nostril & calm, serene muzzle -->
+  <ellipse cx="207" cy="186" rx="4.8" ry="2.4" transform="rotate(24 207 186)" fill="#000000"/>
+  <path d="M210 198 C202 199, 194 197, 187 195"
+        fill="none" stroke="#000000" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Tapered jaw/cheek contour -->
+  <path d="M149 208 C135 194, 125 177, 121 158 C127 175, 137 191, 152 204 Z" fill="#000000"/>
 </svg>
