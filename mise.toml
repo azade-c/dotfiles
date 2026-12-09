@@ -4,6 +4,8 @@ experimental = true
 [dotfiles]
 "~/.config/hypr/hyprland.lua" = { source = ".config/hypr/hyprland.lua" }
 "~/.config/brave-origin-flags.conf" = { source = ".config/brave-origin-flags.conf" }
+"~/.config/omarchy/branding/about.txt" = { source = ".config/omarchy/branding/about.txt" }
+"~/.config/omarchy/branding/screensaver.txt" = { source = ".config/omarchy/branding/screensaver.txt" }
 "~/.agent-browser/config.json" = { source = ".agent-browser/config.json" }
 "~/.agents/skills/agent-browser" = { source = ".agents/skills/agent-browser" }
 

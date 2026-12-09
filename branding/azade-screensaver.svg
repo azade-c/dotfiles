@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="960" height="420">
+  <rect width="640" height="280" fill="#000000"/>
+
+  <!-- Minimal clean Pyrenees rock ridge underfoot -->
+  <path d="M110 256 L220 236 L345 244 L440 220 L530 256 L516 256 L438 228 L345 250 L220 242 L124 256 Z"
+        fill="#ffffff"/>
+
+  <!-- Far horn (higher arc, cleanly separated from near horn) -->
+  <path d="M426 52 C414 24, 388 10, 354 12 C374 18, 392 30, 408 54 Z" fill="#ffffff"/>
+  <!-- Near horn (lower sweep, clean sky gap between horns) -->
+  <path d="M412 60 C396 36, 368 26, 336 32 C356 36, 376 46, 396 66 Z" fill="#ffffff"/>
+
+  <!-- Athletic full-body Pyrenean goat silhouette facing RIGHT -->
+  <path d="M412 58
+           C426 52, 442 56, 454 66
+           L484 88
+           C490 94, 490 102, 482 107
+           C472 112, 460 112, 448 108
+           C445 120, 439 130, 430 136
+           C428 124, 426 116, 422 110
+           C412 118, 404 130, 398 146
+           C394 156, 392 166, 392 174
+           L414 202
+           L424 226
+           L412 228
+           L400 206
+           L378 182
+           L368 238
+           L356 240
+           L362 184
+           C342 192, 314 196, 282 194
+           C264 192, 248 188, 236 182
+           L232 208
+           L246 238
+           L234 240
+           L216 208
+           L218 182
+           L196 208
+           L192 242
+           L180 244
+           L182 204
+           L196 168
+           C188 156, 186 140, 190 124
+           C180 116, 168 112, 158 114
+           C166 102, 180 96, 196 102
+           C212 94, 238 92, 276 96
+           C314 100, 344 100, 366 92
+           C384 85, 396 72, 406 62
+           C408 60, 410 59, 412 58 Z"
+        fill="#ffffff"/>
+
+  <!-- Signature long drooping Pyrenean ear hanging gracefully down-back along neck -->
+  <path d="M418 72 C398 82, 376 104, 364 128 C378 128, 398 114, 416 92 Z" fill="#ffffff"/>
+  <path d="M422 72 C416 88, 402 106, 382 120"
+        fill="none" stroke="#000000" stroke-width="5.5" stroke-linecap="round"/>
+
+  <!-- Subtle eye & leg separation -->
+  <ellipse cx="449" cy="78" rx="4.5" ry="2.6" fill="#000000"/>
+  <path d="M376 178 L368 192 M216 178 L206 196"
+        fill="none" stroke="#000000" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

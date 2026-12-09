@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 280" width="600" height="560">
+  <rect width="300" height="280" fill="#000000"/>
+
+  <!-- Near horn (left, sweeping gracefully up & back-left) -->
+  <path d="M126 84
+           C112 58, 86 42, 48 38
+           C38 37, 30 39, 24 43
+           C40 48, 58 55, 74 66
+           C90 77, 102 88, 110 100 Z"
+        fill="#ffffff"/>
+
+  <!-- Far horn (sweeping gracefully up & back behind crown, cleanly separated) -->
+  <path d="M156 76
+           C150 48, 130 28, 96 20
+           C86 18, 78 19, 72 22
+           C88 28, 106 39, 120 54
+           C130 65, 136 74, 140 84 Z"
+        fill="#ffffff"/>
+
+  <!-- Far drooping Pyrenean ear (positioned BEHIND the right cheek/temple, clearly separated by a black gap!) -->
+  <path d="M196 108
+           C218 112, 242 132, 256 164
+           C259 171, 258 176, 252 177
+           C236 172, 218 158, 204 140
+           C198 132, 194 124, 192 116 Z"
+        fill="#ffffff"/>
+
+  <!-- Head silhouette: shaggy crown forelock, STRAIGHT noble nose bridge, velvety muzzle, neat beard, COMPACT neck -->
+  <path d="M112 94
+           C122 80, 136 74, 150 76
+           C158 70, 168 72, 174 80
+           C182 82, 188 90, 188 100
+           C192 114, 198 132, 206 150
+           C214 166, 222 178, 224 188
+           C226 198, 220 207, 210 212
+           C198 217, 186 218, 176 215
+           C174 228, 168 242, 158 250
+           C154 238, 151 226, 148 216
+           C142 232, 138 244, 134 252
+           C112 252, 92 246, 76 236
+           C86 210, 94 184, 98 156
+           C101 134, 104 112, 112 94 Z"
+        fill="#ffffff"/>
+
+  <!-- Clean black gap separating the far ear from the noble straight nose bridge! -->
+  <path d="M188 100 C193 116, 199 132, 206 148"
+        fill="none" stroke="#000000" stroke-width="6.5" stroke-linecap="round"/>
+
+  <!-- Near ear: signature long soft drooping Pyrenean ear hanging down-left -->
+  <path d="M114 102
+           C90 108, 64 128, 44 160
+           C39 169, 39 176, 46 179
+           C64 176, 86 162, 102 142
+           C112 130, 118 118, 120 108 Z"
+        fill="#ffffff"/>
+
+  <!-- Crisp ear separation & inner fold -->
+  <path d="M119 102 C120 118, 114 134, 102 148"
+        fill="none" stroke="#000000" stroke-width="6" stroke-linecap="round"/>
+  <path d="M106 118 C90 130, 74 146, 58 164"
+        fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Soft shaggy forelock wave (subtle curved wisps, not vertical bars) -->
+  <path d="M138 82 C146 90, 152 96, 160 100
+           M156 80 C166 88, 174 94, 182 98"
+        fill="none" stroke="#000000" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Expressive goat eye (3/4 view, placed cleanly on upper cheek below forelock) -->
+  <path d="M148 134 Q162 125 176 134 Q162 143 148 134 Z" fill="#000000"/>
+  <rect x="157" y="132.5" width="10" height="3.2" rx="1.6" fill="#ffffff"/>
+
+  <!-- Subtle nostril & calm serene muzzle -->
+  <ellipse cx="211" cy="190" rx="5.5" ry="3" transform="rotate(22 211 190)" fill="#000000"/>
+  <path d="M214 205 C204 207, 194 205, 186 201"
+        fill="none" stroke="#000000" stroke-width="3.2" stroke-linecap="round"/>
+
+  <!-- Sculpted cheek/jaw contour separating face from compact collar -->
+  <path d="M148 214 C132 200, 122 182, 118 162"
+        fill="none" stroke="#000000" stroke-width="5" stroke-linecap="round"/>
+</svg>
